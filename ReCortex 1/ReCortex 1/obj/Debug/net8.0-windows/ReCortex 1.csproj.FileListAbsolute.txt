@@ -1,0 +1,18 @@
+D:\Visual\ReCortex 1\ReCortex 1\bin\Debug\net8.0-windows\ReCortex 1.exe
+D:\Visual\ReCortex 1\ReCortex 1\bin\Debug\net8.0-windows\ReCortex 1.deps.json
+D:\Visual\ReCortex 1\ReCortex 1\bin\Debug\net8.0-windows\ReCortex 1.runtimeconfig.json
+D:\Visual\ReCortex 1\ReCortex 1\bin\Debug\net8.0-windows\ReCortex 1.dll
+D:\Visual\ReCortex 1\ReCortex 1\bin\Debug\net8.0-windows\ReCortex 1.pdb
+D:\Visual\ReCortex 1\ReCortex 1\obj\Debug\net8.0-windows\ReCortex_1.Form1.resources
+D:\Visual\ReCortex 1\ReCortex 1\obj\Debug\net8.0-windows\ReCortex 1.csproj.GenerateResource.cache
+D:\Visual\ReCortex 1\ReCortex 1\obj\Debug\net8.0-windows\ReCortex 1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual\ReCortex 1\ReCortex 1\obj\Debug\net8.0-windows\ReCortex 1.AssemblyInfoInputs.cache
+D:\Visual\ReCortex 1\ReCortex 1\obj\Debug\net8.0-windows\ReCortex 1.AssemblyInfo.cs
+D:\Visual\ReCortex 1\ReCortex 1\obj\Debug\net8.0-windows\ReCortex 1.csproj.CoreCompileInputs.cache
+D:\Visual\ReCortex 1\ReCortex 1\obj\Debug\net8.0-windows\ReCortex 1.dll
+D:\Visual\ReCortex 1\ReCortex 1\obj\Debug\net8.0-windows\refint\ReCortex 1.dll
+D:\Visual\ReCortex 1\ReCortex 1\obj\Debug\net8.0-windows\ReCortex 1.pdb
+D:\Visual\ReCortex 1\ReCortex 1\obj\Debug\net8.0-windows\ReCortex 1.genruntimeconfig.cache
+D:\Visual\ReCortex 1\ReCortex 1\obj\Debug\net8.0-windows\ref\ReCortex 1.dll
+D:\Visual\ReCortex 1\ReCortex 1\obj\Debug\net8.0-windows\ReCortex_1.Quiz.resources
+D:\Visual\ReCortex 1\ReCortex 1\obj\Debug\net8.0-windows\ReCortex_1.Main.resources
