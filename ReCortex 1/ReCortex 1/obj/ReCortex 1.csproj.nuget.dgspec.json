@@ -1,24 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Visual\\ReCortex 1\\ReCortex 1\\ReCortex 1.csproj": {}
+    "C:\\Users\\DELL\\Desktop\\re\\ReCortex2\\ReCortex 1\\ReCortex 1\\ReCortex 1.csproj": {}
   },
   "projects": {
-    "D:\\Visual\\ReCortex 1\\ReCortex 1\\ReCortex 1.csproj": {
+    "C:\\Users\\DELL\\Desktop\\re\\ReCortex2\\ReCortex 1\\ReCortex 1\\ReCortex 1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Visual\\ReCortex 1\\ReCortex 1\\ReCortex 1.csproj",
+        "projectUniqueName": "C:\\Users\\DELL\\Desktop\\re\\ReCortex2\\ReCortex 1\\ReCortex 1\\ReCortex 1.csproj",
         "projectName": "ReCortex 1",
-        "projectPath": "D:\\Visual\\ReCortex 1\\ReCortex 1\\ReCortex 1.csproj",
-        "packagesPath": "C:\\Users\\mylap\\.nuget\\packages\\",
-        "outputPath": "D:\\Visual\\ReCortex 1\\ReCortex 1\\obj\\",
+        "projectPath": "C:\\Users\\DELL\\Desktop\\re\\ReCortex2\\ReCortex 1\\ReCortex 1\\ReCortex 1.csproj",
+        "packagesPath": "C:\\Users\\DELL\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\DELL\\Desktop\\re\\ReCortex2\\ReCortex 1\\ReCortex 1\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\mylap\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\DELL\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -68,7 +64,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
